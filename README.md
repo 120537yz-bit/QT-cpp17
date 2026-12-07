@@ -1,5 +1,10 @@
 # DailyKit 记事本
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/120537yz-bit/Qt6.5.3/main/1.png" width="700">
+</p>
+
+
 一个可运行的 Qt 6.5 / C++17 / Qt Quick 记事本示例，使用 SQLite 在本机保存笔记。
 支持桌面端 window, linux, macos,  移动端: 安卓系统，苹果系统，鸿蒙系统(需要在qt6.12版本及以上进行编译)   
 
