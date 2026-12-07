@@ -1,0 +1,44 @@
+# Qt / CMake 构建目录
+build/
+cmake-build-*/
+out/
+
+# Qt Creator
+*.user
+*.user.*
+.qtcreator/
+CMakeLists.txt.user
+
+# Visual Studio
+.vs/
+*.sln
+*.vcxproj*
+Debug/
+Release/
+
+# Android 构建产物
+android-build/
+*.apk
+*.aab
+
+# 签名密钥和证书
+*.jks
+*.keystore
+*.p12
+
+
+# 日志和临时文件
+*.log
+*.tmp
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+
+
+# 个人笔记
+/1.md
+
+# Android 工程目录
+/android/
